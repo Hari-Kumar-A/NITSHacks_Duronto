@@ -1,0 +1,22 @@
+# Python virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Data files (especially large or sensitive ones)
+Transactions_Data
+*.xlsx
+*.csv
+
+# Trained models (if they are large and can be retrained)
+models/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE/Editor-specific settings
+.idea/
+.vscode/

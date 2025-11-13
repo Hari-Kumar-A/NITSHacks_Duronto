@@ -1,0 +1,8 @@
+flask
+pandas
+numpy
+scikit-learn
+lightgbm
+sentence-transformers
+joblib
+gunicorn     # for production server
