@@ -9,6 +9,7 @@ __pycache__/
 Transactions_Data
 *.xlsx
 *.csv
+*.mp4
 
 # Trained models (if they are large and can be retrained)
 models/
